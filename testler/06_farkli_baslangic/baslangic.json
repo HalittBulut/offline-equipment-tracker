@@ -1,0 +1,65 @@
+{
+  "ayarlar": {
+    "pil_esigi": 35,
+    "mobil_paket": 3,
+    "ilk_bekleme_sn": 3,
+    "en_fazla_bekleme_sn": 7
+  },
+  "roller": {
+    "LISANS": {
+      "en_fazla_ekipman": 1
+    },
+    "DOKTORA": {
+      "en_fazla_ekipman": 3
+    }
+  },
+  "kullanicilar": [
+    {
+      "id": "ogr1",
+      "ad": "Işıl Çağlar",
+      "rol": "LISANS"
+    },
+    {
+      "id": "dr1",
+      "ad": "Ömer Güneş",
+      "rol": "DOKTORA"
+    }
+  ],
+  "ekipmanlar": [
+    {
+      "id": "VR2",
+      "ad": "VR gözlüğü"
+    },
+    {
+      "id": "RPI05",
+      "ad": "Raspberry Pi 5"
+    },
+    {
+      "id": "ESP32x",
+      "ad": "ESP32 kartı"
+    },
+    {
+      "id": "OSC1",
+      "ad": "Osiloskop"
+    }
+  ],
+  "malzemeler": [
+    {
+      "id": "FIL",
+      "ad": "Filament",
+      "stok": 0
+    }
+  ],
+  "cihazlar": [
+    {
+      "id": "LAB10",
+      "no": 10,
+      "ad": "Zemin kat"
+    },
+    {
+      "id": "LAB2",
+      "no": 2,
+      "ad": "Bodrum kat"
+    }
+  ]
+}

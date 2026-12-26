@@ -1,0 +1,7 @@
+name: senkron_modul
+description: Ekipman uygulamasının arayüzden bağımsız senkronizasyon modülü (K1-K11).
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.5.0

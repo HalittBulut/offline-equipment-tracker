@@ -1,0 +1,9 @@
+name: qr_kodlari
+description: Demo için K9 biçiminde QR kodları üretir.
+publish_to: none
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  qr: ^3.0.2
